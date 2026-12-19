@@ -16,7 +16,7 @@
 
 <div class="publication-details" markdown="1">
 
-<span class="conference-tag">ICLR 2027</span>
+<span class="conference-tag">ICLR 2027</span> <span class="report-tag">Tech Report 2026</span>
 
 #### [Omni123: Exploring 3D Native Foundation Models with Limited 3D Data by Unifying Text to 2D and 3D Generation](https://arxiv.org/abs/2604.02289)
 

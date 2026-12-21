@@ -1,0 +1,7 @@
+{% assign preview_url = '/images/img/publication_preview/' | append: include.file | relative_url %}
+<div class="publication-visual">
+  <a class="publication-thumbnail{% if include.crop %} publication-thumbnail--crop{% endif %}" href="{{ preview_url }}" aria-label="Enlarge image: {{ include.alt | escape }}">
+    <img src="{{ preview_url }}" alt="{{ include.alt | escape }}" width="{{ include.width }}" height="{{ include.height }}" loading="lazy" decoding="async">
+    <i class="fas fa-search-plus" aria-hidden="true"></i>
+  </a>
+</div>

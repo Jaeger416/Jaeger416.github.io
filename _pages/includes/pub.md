@@ -8,11 +8,9 @@
 <article class="publication" markdown="1">
 
 <!-- Omni123 framework diagram: https://omniweave123.github.io/Omni123/assets/pipeline.png -->
-<div class="publication-visual">
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2604.02289">
-  <img src="{{ '/images/img/publication_preview/omni123-framework.png' | relative_url }}" alt="Omni123 framework: text, image, and 3D tokenization with a unified autoregressive transformer" width="1417" height="540" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="omni123-framework.png" width="1417" height="540"
+   alt="Omni123 framework: text, image, and 3D tokenization with a unified autoregressive transformer" %}
 
 <div class="publication-details" markdown="1">
 
@@ -32,12 +30,10 @@ Chongjie Ye, Cheng Cao, Chuanyu Pan, **Yiming Hao**, Yihao Zhi, Yuanming Hu, Xia
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
 <!-- Teaser source: https://jaeger416.github.io/lofa/ -->
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2512.08785">
-  <img src="{{ '/images/img/publication_preview/lofa-teaser.jpg' | relative_url }}" alt="LoFA teaser: personalized video and image generation compared with conventional LoRA training" width="1600" height="590" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="lofa-teaser.jpg" width="1600" height="590"
+   alt="LoFA teaser: personalized video and image generation compared with conventional LoRA training" %}
 
 <div class="publication-details" markdown="1">
 
@@ -57,11 +53,9 @@ Chongjie Ye, Cheng Cao, Chuanyu Pan, **Yiming Hao**, Yihao Zhi, Yuanming Hu, Xia
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2503.11423">
-  <img src="{{ '/images/img/publication_preview/taste-rob.png' | relative_url }}" alt="TASTE-Rob: generated hand-object interactions, robot transfer, and dataset examples" width="1480" height="835" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="taste-rob.png" width="1480" height="835"
+   alt="TASTE-Rob: generated hand-object interactions, robot transfer, and dataset examples" %}
 
 <div class="publication-details" markdown="1">
 
@@ -81,11 +75,9 @@ Hongxiang Zhao, Xingchen Liu, Mutian Xu, **Yiming Hao**, Weikai Chen, Xiaoguang 
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2403.17239">
-  <img src="{{ '/images/img/publication_preview/drtune.png' | relative_url }}" alt="Deep Reward Supervisions: examples of generated images" width="946" height="629" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="drtune.png" width="946" height="629"
+   alt="Deep Reward Supervisions: examples of generated images" %}
 
 <div class="publication-details" markdown="1">
 
@@ -105,11 +97,9 @@ Xiaoshi Wu\*, **Yiming Hao**\*, Manyuan Zhang, Keqiang Sun, Zhaoyang Huang, Guan
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2306.09341">
-  <img src="{{ '/images/img/publication_preview/hps.jpg' | relative_url }}" alt="Human Preference Score v2 project illustration" width="1024" height="1024" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="hps.jpg" width="1024" height="1024" crop=true
+   alt="Human Preference Score v2 project illustration" %}
 
 <div class="publication-details" markdown="1">
 
@@ -132,12 +122,10 @@ Xiaoshi Wu\*, **Yiming Hao**\*, Keqiang Sun, Yixiong Chen, Feng Zhu, Rui Zhao, H
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
 <!-- Figure source: https://cosmoh2g.github.io/ -->
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2609.07498">
-  <img src="{{ '/images/img/publication_preview/cosmoh2g.jpg' | relative_url }}" alt="CosmoH2G: paired hand and gripper demonstrations and dataset processing pipeline" width="1868" height="1031" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="cosmoh2g.jpg" width="1868" height="1031"
+   alt="CosmoH2G: paired hand and gripper demonstrations and dataset processing pipeline" %}
 
 <div class="publication-details" markdown="1">
 
@@ -157,11 +145,9 @@ Hongxiang Zhao, Mutian Xu, Zeyu Jin, **Yiming Hao**, Shuguang Cui, Xiaoguang Han
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2509.21291">
-  <img src="{{ '/images/img/publication_preview/vc-agent.png' | relative_url }}" alt="VC-Agent: interactive video dataset collection workflow" width="1612" height="825" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="vc-agent.png" width="1612" height="825"
+   alt="VC-Agent: interactive video dataset collection workflow" %}
 
 <div class="publication-details" markdown="1">
 
@@ -181,11 +167,9 @@ Yidan Zhang, Mutian Xu, **Yiming Hao**, Kun Zhou, Jiahao Chang, Xiaoqiang Liu, P
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2509.00777">
-  <img src="{{ '/images/img/publication_preview/intrinsicreal.png' | relative_url }}" alt="IntrinsicReal: adaptation framework for real-world intrinsic decomposition" width="1152" height="695" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="intrinsicreal.png" width="1152" height="695"
+   alt="IntrinsicReal: adaptation framework for real-world intrinsic decomposition" %}
 
 <div class="publication-details" markdown="1">
 
@@ -205,11 +189,9 @@ Xiaokang Wei, Zizheng Yan, Zhangyang Xiong, **Yiming Hao**, Yipeng Qin, Xiaoguan
 
 <article class="publication" markdown="1">
 
-<div class="publication-visual">
-<a class="publication-thumbnail" href="https://arxiv.org/abs/2304.09365">
-  <img src="{{ '/images/img/publication_preview/perception.png' | relative_url }}" alt="Perception Imitation: simulator framework and perception feedback loop" width="668" height="359" loading="lazy" decoding="async">
-</a>
-</div>
+{% include publication-thumbnail.html
+   file="perception.png" width="668" height="359"
+   alt="Perception Imitation: simulator framework and perception feedback loop" %}
 
 <div class="publication-details" markdown="1">
 

@@ -7,10 +7,10 @@
 
 <article class="publication" markdown="1">
 
-<!-- Omni123 teaser (Figure 2): https://arxiv.org/html/2604.02289v1 -->
+<!-- Omni123 framework diagram: https://omniweave123.github.io/Omni123/assets/pipeline.png -->
 <div class="publication-visual">
 <a class="publication-thumbnail" href="https://arxiv.org/abs/2604.02289">
-  <img src="{{ '/images/img/publication_preview/omni123-teaser.jpg' | relative_url }}" alt="Omni123 teaser: joint 2D and 3D generation and instruction-based 3D editing" width="1200" height="1600" loading="lazy" decoding="async">
+  <img src="{{ '/images/img/publication_preview/omni123-framework.png' | relative_url }}" alt="Omni123 framework: text, image, and 3D tokenization with a unified autoregressive transformer" width="1417" height="540" loading="lazy" decoding="async">
 </a>
 </div>
 

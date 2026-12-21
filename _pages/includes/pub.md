@@ -7,10 +7,10 @@
 
 <article class="publication" markdown="1">
 
-<!-- Omni123 framework diagram: https://omniweave123.github.io/Omni123/assets/pipeline.png -->
+<!-- Omni123 ICLR 2027 and technical report teaser: figures/teaser-tog.pdf -->
 {% include publication-thumbnail.html
-   file="omni123-framework.png" width="1417" height="540"
-   alt="Omni123 framework: text, image, and 3D tokenization with a unified autoregressive transformer" %}
+   file="omni123-iclr-teaser.png" width="1980" height="786"
+   alt="Omni123 jointly generates images and 3D shapes from text and edits 3D shapes through successive instructions" %}
 
 <div class="publication-details" markdown="1">
 

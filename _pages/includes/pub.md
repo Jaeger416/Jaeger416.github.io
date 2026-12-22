@@ -7,6 +7,29 @@
 
 <article class="publication" markdown="1">
 
+<!-- Object Anchor technical report, Figure 1: https://arxiv.org/abs/2612.14777 -->
+{% include publication-thumbnail.html
+   file="object-anchor-teaser.jpg" width="1668" height="969"
+   alt="Object Anchor tracks a sofa and refrigerator across four camera views using fixed 3D anchors" %}
+
+<div class="publication-details" markdown="1">
+
+<span class="report-tag">Tech Report 2026</span>
+
+#### [Object Anchor: Scaling Instance-Centric Generative Video Rendering](https://huggingface.co/papers/2612.14777)
+
+Liujia Ma\*, **Yiming Hao**\* (Project Lead), Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han.
+{: .publication-authors }
+
+[Paper](https://arxiv.org/abs/2612.14777) [Project](https://genuxtech.com/research/object-anchor/) [Model](https://huggingface.co/GenuX-Tech/object-anchor) [Dataset](https://huggingface.co/datasets/GenuX-Tech/hyperscene) {% include publication-code.html repo="GenuX-Tech/ObjectAnchor" stars="5" -%}
+{: .publication-links }
+
+</div>
+
+</article>
+
+<article class="publication" markdown="1">
+
 <!-- Omni123 ICLR 2027 and technical report teaser: figures/teaser-tog.pdf -->
 {% include publication-thumbnail.html
    file="omni123-iclr-teaser.png" width="1980" height="786"

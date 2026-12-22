@@ -247,14 +247,20 @@
       color: #204c43;
       text-decoration: none;
     }
-    // The GitHub widget uses a shadow-root host. Align its wrapper, since
-    // iframe styles cannot control the widget's inline baseline.
-    .publication-stars,
-    .publication-stars > span {
+    .publication-links .publication-stars {
+      gap: 5px;
+      padding: 0 0 0 9px;
+      overflow: hidden;
+    }
+    .star-count {
       display: inline-flex;
       align-items: center;
-      min-height: 28px;
-      line-height: 0;
+      align-self: stretch;
+      margin-left: 4px;
+      padding: 0 9px;
+      border-left: 1px solid #cbdcd6;
+      background: #fff;
+      font-variant-numeric: tabular-nums;
     }
     p:has(> .conference-tag), p:has(> .preprint-tag), p:has(> .report-tag) { margin-bottom: 0; }
   }

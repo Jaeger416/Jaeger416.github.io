@@ -44,7 +44,7 @@ Chongjie Ye, Cheng Cao, Chuanyu Pan, **Yiming Hao**, Yihao Zhi, Yuanming Hu, Xia
 **Yiming Hao**\*, Mutian Xu\*, Chongjie Ye, Jie Qin, Shunlin Lu, Yipeng Qin, Xiaoguang Han.
 {: .publication-authors }
 
-[Paper](https://arxiv.org/abs/2512.08785) [Project](https://jaeger416.github.io/lofa) [Code](https://github.com/GAP-LAB-CUHK-SZ/LoFA) <span class="publication-stars"><a class="github-button" href="https://github.com/GAP-LAB-CUHK-SZ/LoFA" data-icon="octicon-star" data-show-count="true" data-size="large" aria-label="Star GAP-LAB-CUHK-SZ/LoFA on GitHub">Star</a></span>
+[Paper](https://arxiv.org/abs/2512.08785) [Project](https://jaeger416.github.io/lofa) {% include publication-code.html repo="GAP-LAB-CUHK-SZ/LoFA" stars="39" -%}
 {: .publication-links }
 
 </div>
@@ -66,7 +66,7 @@ Chongjie Ye, Cheng Cao, Chuanyu Pan, **Yiming Hao**, Yihao Zhi, Yuanming Hu, Xia
 Hongxiang Zhao, Xingchen Liu, Mutian Xu, **Yiming Hao**, Weikai Chen, Xiaoguang Han.
 {: .publication-authors }
 
-[Paper](https://arxiv.org/abs/2503.11423) [Website](https://taste-rob.github.io/) [Code](https://github.com/GAP-LAB-CUHK-SZ/TASTE-Rob) <span class="publication-stars"><a class="github-button" href="https://github.com/GAP-LAB-CUHK-SZ/TASTE-Rob" data-icon="octicon-star" data-show-count="true" data-size="large" aria-label="Star GAP-LAB-CUHK-SZ/TASTE-Rob on GitHub">Star</a></span>
+[Paper](https://arxiv.org/abs/2503.11423) [Website](https://taste-rob.github.io/) {% include publication-code.html repo="GAP-LAB-CUHK-SZ/TASTE-Rob" stars="43" -%}
 {: .publication-links }
 
 </div>
@@ -110,7 +110,7 @@ Xiaoshi Wu\*, **Yiming Hao**\*, Manyuan Zhang, Keqiang Sun, Zhaoyang Huang, Guan
 Xiaoshi Wu\*, **Yiming Hao**\*, Keqiang Sun, Yixiong Chen, Feng Zhu, Rui Zhao, Hongsheng Li.
 {: .publication-authors }
 
-[Paper](https://arxiv.org/abs/2306.09341) [Code](https://github.com/tgxs002/HPSv2) <span class="publication-stars"><a class="github-button" href="https://github.com/tgxs002/HPSv2" data-icon="octicon-star" data-show-count="true" data-size="large" aria-label="Star tgxs002/HPSv2 on GitHub">Star</a></span>
+[Paper](https://arxiv.org/abs/2306.09341) {% include publication-code.html repo="tgxs002/HPSv2" stars="682" -%}
 {: .publication-links }
 
 </div>
@@ -136,7 +136,7 @@ Xiaoshi Wu\*, **Yiming Hao**\*, Keqiang Sun, Yixiong Chen, Feng Zhu, Rui Zhao, H
 Hongxiang Zhao, Mutian Xu, Zeyu Jin, **Yiming Hao**, Shuguang Cui, Xiaoguang Han.
 {: .publication-authors }
 
-[Paper](https://arxiv.org/abs/2609.07498) [Project](https://cosmoh2g.github.io/) [Code](https://github.com/GAP-LAB-CUHK-SZ/CosmoH2G) <span class="publication-stars"><a class="github-button" href="https://github.com/GAP-LAB-CUHK-SZ/CosmoH2G" data-icon="octicon-star" data-show-count="true" data-size="large" aria-label="Star GAP-LAB-CUHK-SZ/CosmoH2G on GitHub">Star</a></span>
+[Paper](https://arxiv.org/abs/2609.07498) [Project](https://cosmoh2g.github.io/) {% include publication-code.html repo="GAP-LAB-CUHK-SZ/CosmoH2G" stars="4" -%}
 {: .publication-links }
 
 </div>
@@ -211,4 +211,4 @@ Xiaoliang Ju, Yiyang Sun, **Yiming Hao**, Yikang Li, Yu Qiao, Hongsheng Li.
 
 </section>
 
-<script async defer src="https://buttons.github.io/buttons.js"></script>
+<script defer src="{{ '/assets/js/publication-stars.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
